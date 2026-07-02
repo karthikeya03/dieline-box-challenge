@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "vite --host 127.0.0.1",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "vite": "latest",
+    "three": "latest"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dieline Folder</title>
+    <script type="module" crossorigin src="/assets/index-Bf0PkzBX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-3l48fF_C.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="toolbar" aria-label="Dieline controls">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <h1>Dieline Folder</h1>
+            <p id="status">Ready for a straight tuck-end carton dieline.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <label class="file-button">
+            <input id="fileInput" type="file" accept="image/png,image/jpeg,image/svg+xml,application/pdf" />
+            Upload dieline
+          </label>
+          <button id="sampleButton" type="button">Use sample carton</button>
+          <button id="foldButton" type="button">Fold closed</button>
+          <button id="flatButton" type="button">Flatten</button>
+        </div>
+        <div class="scrubber">
+          <label for="foldRange">Fold</label>
+          <input id="foldRange" type="range" min="0" max="100" value="0" />
+          <output id="foldValue">0%</output>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="inspector">
+          <div class="inspector-header">
+            <h2>Parsed Carton</h2>
+            <p>Built by Sai Satya Karthikeya · SiviQuant Labs Build Challenge 2026</p>
+          </div>
+          <div class="zone-controls" aria-label="Fold zones">
+            <button class="zone-button" type="button" data-zone="left">
+              <span>Left</span>
+              <strong>Open</strong>
+            </button>
+            <button class="zone-button" type="button" data-zone="right">
+              <span>Right</span>
+              <strong>Open</strong>
+            </button>
+            <button class="zone-button" type="button" data-zone="top">
+              <span>Top</span>
+              <strong>Open</strong>
+            </button>
+            <button class="zone-button" type="button" data-zone="bottom">
+              <span>Bottom</span>
+              <strong>Open</strong>
+            </button>
+          </div>
+          <dl id="stats"></dl>
+          <canvas id="previewCanvas" width="420" height="320" aria-label="Uploaded dieline preview"></canvas>
+        </aside>
+        <section class="viewer" aria-label="Animated 3D box viewer">
+          <div id="scene" class="scene"></div>
+          <div class="hint">Drag to orbit. Wheel or pinch to zoom after folding.</div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
